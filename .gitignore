@@ -1,0 +1,8 @@
+__pycache__/
+licensing.egg-info/
+
+shared_config.py
+private_key.pem
+public_key.pem
+client_fp.bin
+client_lc.bin
